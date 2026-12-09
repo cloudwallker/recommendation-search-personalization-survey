@@ -51,3 +51,11 @@ Papers are grouped into chapters; each entry uses its full original title. The d
 - [生成式模型与智能体](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/04-%E7%94%9F%E6%88%90%E5%BC%8F%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%99%BA%E8%83%BD%E4%BD%93.md>)（33）
 - [数据隐私与可信推荐](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/05-%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E4%B8%8E%E5%8F%AF%E4%BF%A1%E6%8E%A8%E8%8D%90.md>)（7）
 - [推荐搜索的交叉方法](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/06-%E6%8E%A8%E8%8D%90%E6%90%9C%E7%B4%A2%E7%9A%84%E4%BA%A4%E5%8F%89%E6%96%B9%E6%B3%95.md>)（5）
+
+## Export references
+
+Create a UTF-8 RIS file from selected paper IDs in reading order. Omit the IDs to export the entire catalog. Each record includes its title, source link and research domains. The catalog year and evidence level are saved as a note.
+
+```sh
+python export_ris.py P010 P092 --output reading.ris
+```
